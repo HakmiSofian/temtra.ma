@@ -1,0 +1,245 @@
+{
+  "metadata": {
+    "title": "Temtra — Transport de marchandises au Maroc",
+    "description": "Temtra, transporteur national basé à Casablanca. Une flotte moderne pour tous types de marchandises, partout au Maroc."
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "fleet": "Notre flotte",
+    "coverage": "Couverture",
+    "about": "À propos",
+    "contact": "Contact",
+    "quote": "Demander un devis"
+  },
+  "common": {
+    "phone": "Téléphone",
+    "email": "Email",
+    "address": "Adresse",
+    "company": "Temtra",
+    "tagline": "Votre marchandise, notre engagement.",
+    "callUs": "Appelez-nous",
+    "whatsapp": "WhatsApp",
+    "learnMore": "En savoir plus",
+    "getQuote": "Demander un devis"
+  },
+  "home": {
+    "hero": {
+      "badge": "Transporteur national agréé",
+      "title": "Le transport de marchandises, simplifié au Maroc",
+      "subtitle": "Une flotte moderne et une équipe expérimentée pour acheminer tous types de marchandises, partout au Royaume — en toute fiabilité.",
+      "ctaPrimary": "Demander un devis gratuit",
+      "ctaSecondary": "Découvrir nos services"
+    },
+    "stats": {
+      "trucks": "Camions en circulation",
+      "cities": "Villes desservies",
+      "years": "Années d'expérience",
+      "deliveries": "Livraisons réussies"
+    },
+    "services": {
+      "title": "Nos services de transport",
+      "subtitle": "Une offre complète, pensée pour les professionnels exigeants.",
+      "items": {
+        "national": {
+          "title": "Transport national",
+          "description": "Livraison de marchandises entre toutes les régions du Maroc, du Nord au Sud."
+        },
+        "fullLoad": {
+          "title": "Charges complètes",
+          "description": "Camions dédiés pour vos lots complets, avec suivi de bout en bout."
+        },
+        "partialLoad": {
+          "title": "Groupage / Messagerie",
+          "description": "Solution économique pour les envois partiels, avec mutualisation maîtrisée."
+        },
+        "specialized": {
+          "title": "Transport spécialisé",
+          "description": "Marchandises volumineuses, fragiles ou à manutention particulière."
+        },
+        "container": {
+          "title": "Transport portuaire",
+          "description": "Acheminement depuis et vers les ports de Casablanca et Tanger Med."
+        },
+        "express": {
+          "title": "Livraison express",
+          "description": "Solutions urgentes avec engagement de délai sur les axes prioritaires."
+        }
+      }
+    },
+    "why": {
+      "title": "Pourquoi choisir Temtra ?",
+      "subtitle": "Trois engagements qui font la différence.",
+      "items": {
+        "fleet": {
+          "title": "Flotte moderne et entretenue",
+          "description": "Tous nos véhicules sont régulièrement contrôlés et équipés du matériel nécessaire à chaque type de marchandise."
+        },
+        "team": {
+          "title": "Équipe expérimentée",
+          "description": "Des chauffeurs professionnels formés à la sécurité, à la conduite économique et au service client."
+        },
+        "tracking": {
+          "title": "Suivi & transparence",
+          "description": "Un interlocuteur unique et un point de contact direct, du chargement à la livraison."
+        }
+      }
+    },
+    "cta": {
+      "title": "Un projet de transport ? Parlons-en.",
+      "subtitle": "Réponse sous 24h ouvrées avec un devis personnalisé.",
+      "button": "Obtenir un devis"
+    }
+  },
+  "services": {
+    "title": "Nos services",
+    "intro": "De la charge complète à la messagerie, en passant par le transport spécialisé : nous adaptons notre offre à vos contraintes opérationnelles et budgétaires."
+  },
+  "fleet": {
+    "title": "Notre flotte",
+    "intro": "Une vingtaine de véhicules adaptés à chaque type de marchandise. Tous nos camions sont entretenus en interne et équipés du matériel d'arrimage et de manutention nécessaire.",
+    "items": {
+      "tautliner": {
+        "title": "Semi-remorques bâchées",
+        "capacity": "Jusqu'à 25 tonnes • 33 palettes",
+        "description": "Idéales pour les palettes, marchandises générales et longues distances."
+      },
+      "flatbed": {
+        "title": "Plateaux",
+        "capacity": "Jusqu'à 25 tonnes",
+        "description": "Pour les charges atypiques, lourdes ou volumineuses nécessitant un chargement par le haut ou les côtés."
+      },
+      "box": {
+        "title": "Camions fourgons",
+        "capacity": "3,5 à 19 tonnes",
+        "description": "Marchandises sensibles, mobilier, électroménager — protection optimale contre les intempéries."
+      },
+      "light": {
+        "title": "Véhicules utilitaires",
+        "capacity": "Jusqu'à 3,5 tonnes",
+        "description": "Livraisons urbaines, dernier kilomètre et envois urgents en centre-ville."
+      }
+    }
+  },
+  "coverage": {
+    "title": "Couverture nationale",
+    "intro": "Nous opérons sur l'ensemble du territoire marocain, avec une expertise particulière sur les grands axes économiques.",
+    "regions": {
+      "north": "Nord — Tanger, Tétouan, Al Hoceïma",
+      "center": "Centre — Casablanca, Rabat, Kénitra",
+      "atlantic": "Côte Atlantique — El Jadida, Safi, Agadir",
+      "south": "Sud — Marrakech, Laâyoune, Dakhla",
+      "east": "Oriental — Oujda, Nador, Berkane",
+      "interior": "Intérieur — Fès, Meknès, Béni Mellal"
+    }
+  },
+  "about": {
+    "title": "À propos de Temtra",
+    "intro": "Temtra est un transporteur marocain indépendant, basé à Casablanca. Notre métier : déplacer la marchandise de nos clients avec rigueur, sécurité et ponctualité.",
+    "mission": {
+      "title": "Notre mission",
+      "description": "Offrir aux entreprises marocaines une solution de transport fiable, transparente et adaptée à leurs réalités terrain — sans surcoûts cachés, sans mauvaises surprises."
+    },
+    "values": {
+      "title": "Nos valeurs",
+      "items": {
+        "reliability": {
+          "title": "Fiabilité",
+          "description": "Nous respectons les délais annoncés et tenons nos engagements."
+        },
+        "safety": {
+          "title": "Sécurité",
+          "description": "Chaque chargement est sécurisé selon les bonnes pratiques du métier."
+        },
+        "proximity": {
+          "title": "Proximité",
+          "description": "Un interlocuteur dédié qui connaît votre dossier."
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "intro": "Une question, un devis, une urgence ? Notre équipe est joignable 7j/7.",
+    "form": {
+      "name": "Nom complet",
+      "email": "Adresse email",
+      "phone": "Téléphone",
+      "subject": "Sujet",
+      "message": "Votre message",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours…",
+      "success": "Merci, votre message a bien été envoyé. Nous vous recontacterons rapidement.",
+      "error": "Une erreur est survenue. Merci de réessayer ou de nous appeler directement."
+    },
+    "info": {
+      "phoneLabel": "Téléphone",
+      "emailLabel": "Email",
+      "addressLabel": "Adresse",
+      "hoursLabel": "Horaires",
+      "hoursValue": "Lun – Sam : 8h00 – 19h00"
+    }
+  },
+  "quote": {
+    "title": "Demande de devis",
+    "intro": "Décrivez votre besoin en quelques étapes. Nous revenons vers vous avec une proposition sous 24h ouvrées.",
+    "steps": {
+      "shipment": "Marchandise",
+      "route": "Trajet",
+      "contact": "Vos coordonnées"
+    },
+    "fields": {
+      "cargoType": "Type de marchandise",
+      "cargoTypePlaceholder": "ex. Palettes, matériel BTP, mobilier…",
+      "weight": "Poids estimé (kg)",
+      "volume": "Volume (m³)",
+      "packaging": "Conditionnement",
+      "packagingOptions": {
+        "pallets": "Palettes",
+        "bulk": "Vrac",
+        "boxes": "Cartons",
+        "other": "Autre"
+      },
+      "origin": "Ville de chargement",
+      "destination": "Ville de livraison",
+      "pickupDate": "Date de chargement souhaitée",
+      "vehicleType": "Type de camion souhaité",
+      "vehicleOptions": {
+        "any": "Indifférent",
+        "light": "Utilitaire (≤ 3,5 t)",
+        "medium": "Porteur (3,5 – 19 t)",
+        "heavy": "Semi-remorque (≥ 19 t)",
+        "flatbed": "Plateau"
+      },
+      "name": "Nom complet",
+      "company": "Société",
+      "email": "Email",
+      "phone": "Téléphone",
+      "notes": "Précisions complémentaires",
+      "notesPlaceholder": "Contraintes d'accès, fragilité, horaires, etc."
+    },
+    "actions": {
+      "next": "Suivant",
+      "previous": "Précédent",
+      "submit": "Envoyer la demande",
+      "sending": "Envoi…"
+    },
+    "messages": {
+      "success": "Votre demande a bien été reçue. Un membre de l'équipe vous contactera très vite.",
+      "error": "Impossible d'envoyer la demande. Merci de réessayer ou de nous joindre par téléphone."
+    }
+  },
+  "footer": {
+    "tagline": "Transporteur national basé à Casablanca. Tous types de marchandises, partout au Maroc.",
+    "navTitle": "Navigation",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "rights": "Tous droits réservés."
+  },
+  "errors": {
+    "required": "Ce champ est requis",
+    "email": "Email invalide",
+    "phone": "Numéro de téléphone invalide",
+    "min": "Trop court"
+  }
+}
