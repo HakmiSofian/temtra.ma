@@ -1,0 +1,245 @@
+{
+  "metadata": {
+    "title": "Temtra — Freight transport across Morocco",
+    "description": "Temtra is a national freight carrier based in Casablanca. A modern fleet for all types of cargo, anywhere in Morocco."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "fleet": "Our fleet",
+    "coverage": "Coverage",
+    "about": "About",
+    "contact": "Contact",
+    "quote": "Request a quote"
+  },
+  "common": {
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "company": "Temtra",
+    "tagline": "Your cargo, our commitment.",
+    "callUs": "Call us",
+    "whatsapp": "WhatsApp",
+    "learnMore": "Learn more",
+    "getQuote": "Request a quote"
+  },
+  "home": {
+    "hero": {
+      "badge": "Licensed national carrier",
+      "title": "Freight transport across Morocco, made simple",
+      "subtitle": "A modern fleet and an experienced team to move every type of cargo, anywhere in the Kingdom — reliably.",
+      "ctaPrimary": "Get a free quote",
+      "ctaSecondary": "Explore our services"
+    },
+    "stats": {
+      "trucks": "Trucks in operation",
+      "cities": "Cities served",
+      "years": "Years of experience",
+      "deliveries": "Successful deliveries"
+    },
+    "services": {
+      "title": "Our transport services",
+      "subtitle": "A comprehensive offering, built for demanding professionals.",
+      "items": {
+        "national": {
+          "title": "National transport",
+          "description": "Goods delivery between every region of Morocco, from North to South."
+        },
+        "fullLoad": {
+          "title": "Full truckloads",
+          "description": "Dedicated trucks for your full loads, with end-to-end tracking."
+        },
+        "partialLoad": {
+          "title": "Groupage / LTL",
+          "description": "Cost-effective solution for partial shipments through optimized consolidation."
+        },
+        "specialized": {
+          "title": "Specialized transport",
+          "description": "Oversized, fragile or hard-to-handle cargo, treated with care."
+        },
+        "container": {
+          "title": "Port haulage",
+          "description": "Transport to and from the ports of Casablanca and Tanger Med."
+        },
+        "express": {
+          "title": "Express delivery",
+          "description": "Urgent shipments with committed lead times on priority lanes."
+        }
+      }
+    },
+    "why": {
+      "title": "Why choose Temtra?",
+      "subtitle": "Three commitments that make the difference.",
+      "items": {
+        "fleet": {
+          "title": "Modern, well-maintained fleet",
+          "description": "All vehicles are regularly inspected and equipped with the right gear for each cargo type."
+        },
+        "team": {
+          "title": "Experienced team",
+          "description": "Professional drivers trained in safety, fuel-efficient driving and customer service."
+        },
+        "tracking": {
+          "title": "Tracking & transparency",
+          "description": "A single point of contact, from loading to final delivery."
+        }
+      }
+    },
+    "cta": {
+      "title": "Got a transport project? Let's talk.",
+      "subtitle": "Personalized quote within 24 business hours.",
+      "button": "Get a quote"
+    }
+  },
+  "services": {
+    "title": "Our services",
+    "intro": "From full truckloads to groupage and specialized transport, we tailor our offering to your operational and budget constraints."
+  },
+  "fleet": {
+    "title": "Our fleet",
+    "intro": "Around twenty vehicles fitted for every cargo type. All trucks are maintained in-house and equipped with proper lashing and handling gear.",
+    "items": {
+      "tautliner": {
+        "title": "Curtainsider semi-trailers",
+        "capacity": "Up to 25 tons • 33 pallets",
+        "description": "Ideal for palletized goods, general cargo and long-haul routes."
+      },
+      "flatbed": {
+        "title": "Flatbeds",
+        "capacity": "Up to 25 tons",
+        "description": "For oversized, heavy or non-standard loads requiring top or side loading."
+      },
+      "box": {
+        "title": "Box trucks",
+        "capacity": "3.5 to 19 tons",
+        "description": "Sensitive goods, furniture, appliances — protected from the elements."
+      },
+      "light": {
+        "title": "Light commercial vehicles",
+        "capacity": "Up to 3.5 tons",
+        "description": "Urban deliveries, last-mile and urgent inner-city shipments."
+      }
+    }
+  },
+  "coverage": {
+    "title": "Nationwide coverage",
+    "intro": "We operate across the whole Moroccan territory, with strong expertise on the main economic corridors.",
+    "regions": {
+      "north": "North — Tangier, Tetouan, Al Hoceima",
+      "center": "Center — Casablanca, Rabat, Kenitra",
+      "atlantic": "Atlantic Coast — El Jadida, Safi, Agadir",
+      "south": "South — Marrakech, Laayoune, Dakhla",
+      "east": "Oriental — Oujda, Nador, Berkane",
+      "interior": "Inland — Fez, Meknes, Beni Mellal"
+    }
+  },
+  "about": {
+    "title": "About Temtra",
+    "intro": "Temtra is an independent Moroccan freight carrier based in Casablanca. Our job: moving our customers' goods with rigor, safety and punctuality.",
+    "mission": {
+      "title": "Our mission",
+      "description": "To give Moroccan companies a reliable, transparent transport solution that fits their operational reality — no hidden costs, no surprises."
+    },
+    "values": {
+      "title": "Our values",
+      "items": {
+        "reliability": {
+          "title": "Reliability",
+          "description": "We honor the lead times we commit to."
+        },
+        "safety": {
+          "title": "Safety",
+          "description": "Every load is secured following industry best practices."
+        },
+        "proximity": {
+          "title": "Proximity",
+          "description": "A dedicated contact who knows your file."
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Get in touch",
+    "intro": "A question, a quote, an emergency? Our team is available 7 days a week.",
+    "form": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone",
+      "subject": "Subject",
+      "message": "Your message",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "success": "Thank you, your message has been sent. We will get back to you shortly.",
+      "error": "Something went wrong. Please try again or call us directly."
+    },
+    "info": {
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "addressLabel": "Address",
+      "hoursLabel": "Hours",
+      "hoursValue": "Mon – Sat: 8:00 AM – 7:00 PM"
+    }
+  },
+  "quote": {
+    "title": "Quote request",
+    "intro": "Describe your need in a few steps. We'll come back to you with a proposal within 24 business hours.",
+    "steps": {
+      "shipment": "Cargo",
+      "route": "Route",
+      "contact": "Your details"
+    },
+    "fields": {
+      "cargoType": "Cargo type",
+      "cargoTypePlaceholder": "e.g. Pallets, construction equipment, furniture…",
+      "weight": "Estimated weight (kg)",
+      "volume": "Volume (m³)",
+      "packaging": "Packaging",
+      "packagingOptions": {
+        "pallets": "Pallets",
+        "bulk": "Bulk",
+        "boxes": "Boxes",
+        "other": "Other"
+      },
+      "origin": "Pickup city",
+      "destination": "Delivery city",
+      "pickupDate": "Preferred pickup date",
+      "vehicleType": "Preferred truck type",
+      "vehicleOptions": {
+        "any": "No preference",
+        "light": "Light (≤ 3.5 t)",
+        "medium": "Medium (3.5 – 19 t)",
+        "heavy": "Semi-trailer (≥ 19 t)",
+        "flatbed": "Flatbed"
+      },
+      "name": "Full name",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone",
+      "notes": "Additional notes",
+      "notesPlaceholder": "Access constraints, fragility, time windows, etc."
+    },
+    "actions": {
+      "next": "Next",
+      "previous": "Previous",
+      "submit": "Submit request",
+      "sending": "Sending…"
+    },
+    "messages": {
+      "success": "Your request has been received. A team member will reach out shortly.",
+      "error": "We couldn't send your request. Please retry or call us."
+    }
+  },
+  "footer": {
+    "tagline": "National freight carrier based in Casablanca. Every cargo type, anywhere in Morocco.",
+    "navTitle": "Navigation",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved."
+  },
+  "errors": {
+    "required": "This field is required",
+    "email": "Invalid email",
+    "phone": "Invalid phone number",
+    "min": "Too short"
+  }
+}
